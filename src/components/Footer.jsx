@@ -6,13 +6,13 @@ function Footer() {
   return (
     <footer className="py-8 bg-gray-800 text-white text-center space-y-4">
       <div className="flex justify-center gap-6">
-        <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">
+        <a href="https://github.com/VISHAL2005V" target="_blank" rel="noreferrer">
           <Github size={24} />
         </a>
         <a href="https://www.linkedin.com/in/vishal-r-s-b8075a258/" target="_blank" rel="noreferrer">
           <Linkedin size={24} />
         </a>
-        <a href="mailto:youremail@example.com">
+        <a href="rishivishal2005@gmail.com">
           <Mail size={24} />
         </a>
       </div>
